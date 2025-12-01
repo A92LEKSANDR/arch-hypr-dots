@@ -1,46 +1,50 @@
-* {
-    border: none;
-}
-
 window {
     margin: 0px;
-    font-size: 20px;            
-    border-radius: 15px;
+    background-color: #282a36;
+    border-radius: 30px;
     border: 2px solid #9ccfd8;
-    background-color: rgba(35,33,54,0.5);
 }
 
-/*DRUN*/
 #input {
-    margin: 8px;
-    border-radius: 20px;
-    border: 2px solid #9ccfd8;
-    background-color: transparent;
-    font-size: 18px;
-    font-weight: normal;
-    color: rgba(255,255,255,0.8);
+    margin: 5px;
+    border: none;
+    color: #9ccfd8;
+    background-color: #44475a;
+    border-radius: 30px;
+}
+
+#inner-box {
+    margin: 5px;
+    border: none;
+    background-color: #282a36;
+    border-radius: 30px;
+}
+
+#outer-box {
+    margin: 15px;
+    border: none;
+    background-color: #282a36;
 }
 
 #scroll {
-    margin: 5px;
-    border: 2px solid rgba(0,0,0,0);
-    background-color: rgba(0,0,0,0);
-}
-
-#entry image {
-    padding-right: 3px;
-    background-color: transparent;
-}
-
-#entry:selected {
     margin: 0px;
     border: none;
-    background-color: rgba(255,255,255,0.1) !important;
 }
 
-#text:selected {
+#text {
     margin: 5px;
-    color: white;
-    font-size: 30px;
-    font-weight: bold;
+    border: none;
+    color: #9ccfd8;
+} 
+
+#entry:selected {
+    background-color: #44475a;
+    border-radius: 20px;
+    outline: none;
+}
+
+#entry:selected * {
+    background-color: #44475a;
+    border-radius: 20px;
+    outline: none;
 }
