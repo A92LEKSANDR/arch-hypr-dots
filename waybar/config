@@ -1,0 +1,63 @@
+{
+    "height": 20,
+    "width": 980,
+    "margin-top": 10,
+
+    "modules-left": ["hyprland/workspaces","tray"],
+    "modules-center": ["clock"],
+    "modules-right": ["network", "pulseaudio", "backlight","hyprland/language","battery"],
+     "hyprland/workspaces": {
+        "format": "{id}"
+    },
+    "clock": {
+        "format": "{:%e %B %Y %H:%M}",
+        "timezone": "Europe/Moscow",
+        "tooltip": false
+    },
+    "hyprland/language": {
+		"format": "{}",
+		"format-en": "en",
+	    "format-ru": "ru"
+    },
+    "backlight": {
+        "device": "intel_backlight",
+        "format": " {percent}",
+        "tooltip": false
+    },
+    "cpu": {
+        "format": "🧠{usage}%",
+        "interval": 2,
+        "tooltip-format": "Usage CPU: {usage}%\nFrequency: {avg_frequency} GHz"
+    },
+    "memory": {
+        "format": "{}",
+        "tooltip": false
+    },
+    "battery": {
+        "interval": 60,
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon} {capacity}",
+        "format-icons": ["", "", "", "", ""],
+        "max-length": 25,
+        "tooltip": false
+    },
+    "network": {
+        "format": " {signalStrength}",
+        "tooltip": false
+    },
+    "pulseaudio": {
+        "format": " {volume}",
+        "format-bluetooth": " {volume}",
+        "format-muted": "",
+        "tooltip": false
+    },
+    "temperature": {
+    "hwmon-path-abs": "/sys/devices/platform/coretemp.0/hwmon",          
+       "input-filename": "temp2_input",                                         "format": "🌡️{temperatureC}°C",
+       "critical-threshold": 75,       
+        "tooltip-format": "Temperature CPU: {temperatureC}°C\nCritical: 75°C"   
+    },
+}
