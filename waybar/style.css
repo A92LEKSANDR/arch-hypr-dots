@@ -47,3 +47,6 @@ window#waybar {
     padding: 0 5px;
     color: #c0caf5;
 }
+#workspaces button.active {
+    color: #50fa7b;
+}
